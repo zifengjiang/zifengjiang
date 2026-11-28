@@ -21,8 +21,8 @@ A native iOS companion app for *Splatoon 3* — keeping battle logs, Salmon Run 
   <tr>
     <td align="center">
 
-<a href="assets/home.png"><img src="assets/home.png" width="260" alt="imink Home: live stage schedules and 50-match win/loss matrix" /></a>
-<sub>**[Home](assets/home.png)** · Live stage rotations &amp; 50-match W/L matrix</sub>
+<a href="assets/home.png"><img src="assets/home.png" width="260" alt="imink Home: live stage rotations and 500-match history matrix" /></a>
+<sub>**[Home](assets/home.png)** · Live stage rotations &amp; 500-match matrix</sub>
 
 </td>
     <td align="center">

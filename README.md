@@ -21,8 +21,8 @@
   <tr>
     <td align="center">
 
-<a href="assets/home.png"><img src="assets/home.png" width="260" alt="imink 主页：实时日程与近 50 场胜负矩阵" /></a>
-<sub>**[主页](assets/home.png)** · 实时轮换日程与近 50 场胜负矩阵</sub>
+<a href="assets/home.png"><img src="assets/home.png" width="260" alt="imink 主页：实时轮换日程与 500 场记录矩阵" /></a>
+<sub>**[主页](assets/home.png)** · 实时轮换日程与 500 场记录矩阵</sub>
 
 </td>
     <td align="center">
